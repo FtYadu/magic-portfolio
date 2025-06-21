@@ -15,6 +15,9 @@ type Metadata = {
   summary: string;
   image?: string;
   images: string[];
+  /**
+   * Optional tag for the post. A single label used for categorization.
+   */
   tag?: string;
   team: Team[];
   link?: string;
@@ -44,7 +47,7 @@ function readMDXFile(filePath: string) {
     summary: data.summary || "",
     image: data.image || "",
     images: data.images || [],
-    tag: data.tag || [],
+    tag: data.tag || "",
     team: data.team || [],
     link: data.link || "",
   };
